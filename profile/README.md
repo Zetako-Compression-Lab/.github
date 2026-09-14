@@ -1,15 +1,17 @@
 # Zetako Compression Lab
 
-**Sovereign software infrastructure and original deep-tech research.**
+**Sovereign digital infrastructure, built from original research.**
 
-Zetako Compression Lab is the public engineering and research showcase for **Zetako S.à r.l.**
+Zetako Compression Lab is the public engineering and research showcase for **Zetako S.à r.l.**, a Luxembourg deep-tech company developing proprietary technologies for compression, collaboration and digital infrastructure.
 
-The organization documents two complementary areas of work:
+The public organization covers four product lines:
 
-- **ZNode** — sovereign workspace infrastructure for private organizational communication, collaboration, governance and controlled operations;
-- **Zetako compression research** — proprietary lossless-compression technologies for blockchain infrastructure, general-purpose data and embedded telemetry.
+- **ZNode** — sovereign workspace infrastructure with governed AI operations;
+- **ZCaps** — adaptive lossless compression for modern data infrastructure;
+- **ZChain** — blockchain-native lossless compression;
+- **ZNano** — lossless compression for structured telemetry and constrained embedded systems.
 
-Production source code and proprietary codec cores remain private. This GitHub organization publishes the engineering evidence around the products: architecture, methodology, benchmark results, deployment models, product evolution, operational boundaries, integration experiments and clearly scoped technical claims.
+Production source code and proprietary codec cores remain private. These repositories publish product evidence, benchmark results, architecture boundaries, deployment models, validation results and clearly scoped technical claims without exposing sensitive implementation details.
 
 **Luxembourg · [zetako.ai](https://zetako.ai/) · contact@zetako.ai**
 
@@ -19,204 +21,189 @@ Production source code and proprietary codec cores remain private. This GitHub o
 
 | Project | Focus | Public repository |
 |---|---|---|
-| **ZNode** | Sovereign workspace infrastructure | [Znode-sovereign-workspace-infrastructure](https://github.com/Zetako-Compression-Lab/Znode-sovereign-workspace-infrastructure) |
-| **ZCaps** | General-purpose adaptive lossless compression research | [Zcaps-Adaptive-lossless-statistical-compressor](https://github.com/Zetako-Compression-Lab/Zcaps-Adaptive-lossless-statistical-compressor) |
+| **ZNode** | Sovereign workspace infrastructure with governed AI | [Znode-sovereign-workspace-infrastructure](https://github.com/Zetako-Compression-Lab/Znode-sovereign-workspace-infrastructure) |
+| **ZCaps** | Adaptive lossless compression for modern data infrastructure | [Zcaps-Adaptive-lossless-statistical-compressor](https://github.com/Zetako-Compression-Lab/Zcaps-Adaptive-lossless-statistical-compressor) |
 | **ZChain** | Blockchain-native lossless compression engine | [ZChain-blockchain-native-lossless-compression-engine](https://github.com/Zetako-Compression-Lab/ZChain-blockchain-native-lossless-compression-engine) |
 | **ZNano** | Lossless compression for embedded telemetry | [Znano-Structured-Telemetry-Compression](https://github.com/Zetako-Compression-Lab/Znano-Structured-Telemetry-Compression) |
+| **ZMDC** | Open modern-data compression corpus | [zetako-modern-data-corpus](https://github.com/Zetako-Compression-Lab/zetako-modern-data-corpus) |
 
 ---
 
-## ZNode
+# ZNode
 
-### Sovereign workspace infrastructure
+## Sovereign workspace infrastructure with governed AI operations
 
-ZNode is Zetako's **self-hosted, single-node sovereign workspace** for organizations that want to retain control over communications, collaboration, data, administration and operational access.
+ZNode is Zetako's private workspace platform for organizations that want to retain control over communications, files, meetings, users, governance and operational infrastructure.
 
-The platform combines product surfaces such as:
+The current public release line documents:
 
-- direct and group messaging;
-- workspace and file collaboration;
-- voice, video and meetings;
-- administrative and policy controls;
-- audit and security event records;
+- private messaging and group collaboration;
+- workspace files and controlled sharing;
+- meetings, voice/video and calendar workflows;
+- administration, policy and audit;
 - compliance-oriented governance;
-- controlled support and maintenance models;
-- agent-ready infrastructure with scoped execution, visible principals and auditability.
+- Passkeys and modern PWA/mobile integration;
+- governed Agent operations with customer-controlled authority.
 
-The public ZNode repository is an **engineering evidence layer**, not the proprietary application source repository.
+### Current public release evidence
 
-It currently documents:
+| Item | Current evidence |
+|---|---:|
+| Canonical release | **ZNode v2.84** |
+| Governed live Agent tools | **103** |
+| Agent operational domains | **9** |
+| Remaining Admin `catalog_only` mappings | **0** |
+| Authority modes | **Deny / Ask / Allow** |
+| Emergency controls | **Pause / Resume / Cancel / Kill all** |
+| Last published automated test baseline | **1,613 tests** |
 
-- product evolution;
-- single-node architecture and deployment boundaries;
-- reference deployment profile;
-- SQLite + local-filesystem data model;
-- operating and support models;
-- Compliance Center and governance model;
-- security and test evidence;
-- performance methodology;
-- live external-vs-backend latency decomposition;
-- future capacity, SFU, storage and pilot benchmark campaigns.
+A ZNode Agent is a visible application principal operating through normal ZNode permissions and customer-defined policy. Effective authority remains governed by roles, scopes, ACLs, per-tool policy and human confirmation where required.
 
-Current public engineering evidence includes a **1,613-test automated suite**, **327 HTTP routes**, **6 read-only agent tools**, **9 scoped compliance export data types**, and an instrumented live-development latency baseline that separates external TCP/TLS/network time from ZNode application processing.
+> **Delegate the work. Keep the authority.**
 
-The supported V1 profile is intentionally **single-node by design**: one controlled deployment boundary, local transactional state, local filesystem storage, dedicated Z-Connect/SFU services where enabled, and explicit backup/recovery ownership.
-
-**Positioning:** *Sovereign workspace infrastructure.*
+The public ZNode repository is an engineering evidence layer rather than a mirror of the proprietary application source.
 
 [Explore ZNode →](https://github.com/Zetako-Compression-Lab/Znode-sovereign-workspace-infrastructure)
 
 ---
 
-## Compression research portfolio
+# ZCaps
 
-Zetako develops three specialized compression lines for three different engineering constraints: **general-purpose data**, **blockchain infrastructure**, and **embedded telemetry**.
+## Adaptive lossless compression for modern data infrastructure
 
-### ZCaps
+ZCaps is Zetako's proprietary lossless compression engine for structured, machine-generated and scientific data.
 
-#### General-purpose adaptive lossless compression research
+It is developed as a compression layer focused on:
 
-ZCaps explores a general-purpose codec architecture built around **adaptive context modeling, prediction, and statistical entropy coding**.
+- high compression density;
+- exact reconstruction;
+- selective access;
+- heterogeneous modern-data workloads;
+- parallel workload scaling on modern infrastructure.
 
-The research direction is deliberately different from a conventional dictionary-first compressor: instead of primarily searching for repeated byte sequences, ZCaps continuously learns from the stream and models what is likely to occur next.
+### Public benchmark highlights
 
-Public work includes:
+On the frozen **ZMDC-1G v1** modern-data corpus:
 
-- exact lossless validation on established compression corpora;
-- compression-density and throughput measurements;
-- adaptive context-modeling research;
-- Balanced / Fast / Max optimization directions;
-- architecture documentation at a non-proprietary level;
-- clear separation between codec-only speed and full product-path overhead.
+- **1.00 GB → 150.05 MB**;
+- **6.66× aggregate compression ratio**;
+- smallest aggregate output among the tested configurations;
+- ZCaps led **7 of 9** workload families.
 
-**Positioning:** *General-purpose adaptive lossless compression research.*
+A separate 41.1 GiB heterogeneous campaign covered **1,663 files across 25 corpora**. Another scientific-data campaign covered **30 large datasets**, including genomic workloads, with measured selective extraction and compression ratios reaching **134.6×** on the documented VCF chr21 dataset.
 
-[Explore ZCaps →](https://github.com/Zetako-Compression-Lab/Zcaps-Adaptive-lossless-statistical-compressor)
+The modern-data corpus itself is published separately as **ZMDC**, with a frozen reference release, manifest and checksums.
+
+[Explore ZCaps →](https://github.com/Zetako-Compression-Lab/Zcaps-Adaptive-lossless-statistical-compressor)  
+[Explore ZMDC →](https://github.com/Zetako-Compression-Lab/zetako-modern-data-corpus)
 
 ---
 
-### ZChain
+# ZChain
 
-#### Blockchain-native lossless compression engine
+## Blockchain-native lossless compression engine
 
-ZChain is designed for **structured blockchain data paths**, where the runtime already knows whether it is processing blocks, receipts, transactions, signatures, RPC payloads, account keys, consensus results, or storage records.
+ZChain is designed for blockchain-native data paths where the runtime already knows the structure of the data being processed.
 
-Rather than treating every payload as generic bytes, ZChain increasingly uses that structural knowledge to choose the right compression model for the serialization family being processed.
+Current public work covers Ethereum, Solana, Agave, Cosmos/CometBFT and additional blockchain integration models.
 
-Its public engineering history deliberately shows the evolution of the product:
+Selected current public results include:
 
-**v3 → v4 → Speed_First → blockchain-aware models → schema-assisted models → current Blockchain Engine direction**
+| Workload | Savings | Encode | Decode |
+|---|---:|---:|---:|
+| Ethereum Reth JSON (`ethereum-hex`) | **82.37%** | **131.11 MiB/s** | **114.69 MiB/s** |
+| Solana mainnet RPC JSON | **82.79%** | **110.40 MiB/s** | **67.93 MiB/s** |
+| CometBFT CosmosHub RPC JSON | **69.53%** | **67.29 MiB/s** | **43.19 MiB/s** |
+| Agave ledger source | **74.73%** | **81.81 MiB/s** | **54.38 MiB/s** |
 
-The public repository contains dedicated benchmark and methodology pages for:
-
-- **Ethereum / Reth**;
-- **Solana mainnet RPC**;
-- **Agave validator integration**;
-- **Cosmos / CometBFT**;
-- version-to-version performance deltas;
-- compatibility boundaries;
-- selected codec comparisons.
-
-The goal is straightforward: **reduce the bytes moved or stored by blockchain infrastructure while preserving exact reconstruction and keeping processing cost practical for the target path.**
-
-**Positioning:** *Blockchain-native lossless compression engine.*
+The public repository documents product evolution, supported integration boundaries and measured chain-specific results while keeping the proprietary compression core private.
 
 [Explore ZChain →](https://github.com/Zetako-Compression-Lab/ZChain-blockchain-native-lossless-compression-engine)
 
 ---
 
-### ZNano
+# ZNano
 
-#### Lossless compression for embedded telemetry
+## Lossless compression for structured telemetry and constrained systems
 
-ZNano targets **structured telemetry and constrained devices**, where bandwidth, flash, RAM, deterministic reconstruction, and implementation footprint all matter.
+ZNano targets device payloads where bandwidth, implementation footprint and exact reconstruction matter.
 
-The public evidence set covers metering and telemetry payloads, multi-frame processing, host validation, MCU-oriented footprint measurements, and functional evidence across Cortex-M class targets.
+Current public evidence includes:
 
-Typical domains include:
+| Metric | Current evidence |
+|---|---:|
+| SHA-verified structured rerun rows | **10 / 10 pass** |
+| SHA-verified incompressible controls | **4 / 4 pass** |
+| Verified structured reduction range | **23.46% – 90.85%** |
+| Verified structured mean reduction | **56.32%** |
+| Verified structured median reduction | **58.14%** |
+| MCU targets represented | **Cortex-M0/M0+, M3, M4, M4F** |
 
-- smart metering;
-- industrial telemetry;
-- IoT and LPWAN;
-- GNSS / positioning;
-- embedded systems with constrained memory and transport budgets.
-
-The documentation explicitly separates **host benchmark timing** from **MCU runtime claims**, and distinguishes measured, calculated, and target-dependent metrics.
-
-**Positioning:** *Lossless compression for embedded telemetry.*
+Public evidence covers metering, GNSS and telemetry workloads, multi-frame processing, selective frame decoding, host validation and MCU-oriented footprint measurements.
 
 [Explore ZNano →](https://github.com/Zetako-Compression-Lab/Znano-Structured-Telemetry-Compression)
 
 ---
 
-## Why three compression lines?
+# ZMDC
+
+## Zetako Modern Data Corpus
+
+ZMDC is an open, deterministic synthetic corpus for benchmarking compression on contemporary structured and machine-generated data.
+
+The frozen **ZMDC-1G v1.0** reference contains:
+
+- **1,000,037,807 primary bytes**;
+- **951,552 records**;
+- **13 primary files**;
+- **9 workload families**;
+- a public pre-generated release archive, manifest and checksums.
+
+ZMDC is maintained independently from codec rankings so external compression projects can use the same frozen reference corpus.
+
+[Explore ZMDC →](https://github.com/Zetako-Compression-Lab/zetako-modern-data-corpus)
+
+---
+
+## One research stack, specialized products
 
 Compression is not one problem.
 
-A blockchain validator, a general-purpose archive, and a Cortex-M telemetry device operate under very different constraints. Zetako therefore develops separate architectures instead of forcing one codec to compromise across every workload.
+A blockchain runtime, a large modern-data platform and a Cortex-M telemetry device operate under very different constraints. Zetako therefore develops specialized technologies rather than forcing one implementation to compromise across every workload.
 
-| Constraint | ZCaps | ZChain | ZNano |
-|---|---:|---:|---:|
-| General-purpose data | **Primary** | Secondary | No |
-| Blockchain structure awareness | No | **Primary** | No |
-| Embedded / MCU constraints | No | Limited | **Primary** |
-| Adaptive statistical modeling | **Core research** | Used where relevant | Lightweight / constrained |
-| Throughput-sensitive infrastructure | Yes | **Primary** | Target-dependent |
-| Tiny implementation footprint | No | No | **Primary** |
+ZNode extends the same engineering philosophy into sovereign collaboration infrastructure: the organization keeps control over deployment, data and delegated operations.
 
 ---
 
-## How we publish engineering evidence
+## Public evidence, private implementation
 
-This organization is an **evidence layer**, not a source-code dump of proprietary implementations.
+This GitHub organization is an **evidence layer**, not a source-code dump of proprietary products.
 
-We publish material that allows an external engineer, researcher, customer, security team, partner, or investor to understand what has been built and how the claims are supported:
+Public material includes:
 
+- measured benchmark results;
 - architecture and deployment boundaries;
-- reproducible benchmark methodology;
-- public datasets or dataset-fetch instructions where appropriate;
-- exact round-trip integrity evidence for compression research;
-- compression ratio and throughput reported together;
-- hardware and build context for performance measurements;
-- version evolution and measurable engineering deltas;
-- integration architecture and readiness boundaries;
-- security and governance evidence at a non-sensitive level;
-- limitations when they materially affect interpretation.
+- product and release evolution;
+- lossless validation evidence;
+- non-sensitive security and governance information;
+- integration-oriented documentation;
+- explicit limits where they materially affect interpretation.
 
-We intentionally keep private:
+Kept private:
 
-- proprietary ZNode production source code;
-- proprietary codec core implementations;
-- production credentials and secrets;
-- customer data and customer-specific deployment details;
-- exploit-relevant security implementation details;
-- internal tuning data;
-- sensitive or customer-specific datasets;
-- protected commercial integrations.
-
----
-
-## Engineering principles
-
-**Measured claims should be inspectable.** Public performance claims should retain enough methodology and scope to be interpreted correctly.
-
-**Sovereignty requires operational clarity.** Deployment boundaries, data ownership, support access and recovery responsibilities should be explicit.
-
-**Lossless means exact reconstruction.** A compression improvement only counts when the original payload is reconstructed exactly.
-
-**Ratio and speed belong together.** A smaller output with unacceptable latency is not automatically a better engineering result.
-
-**Native codec and integration overhead are separate measurements.** Build profile, wrappers, I/O, hashing, serialization, network paths and host application behavior can materially affect observed throughput or latency.
-
-**Claims stay scoped.** A result on one deployment, corpus, blockchain payload, MCU target or hardware configuration is not presented as a universal guarantee.
-
-**Continuous iteration matters.** Public version histories are intended to show measurable progress in performance, capability, compatibility, governance and deployment readiness.
+- proprietary product source code;
+- proprietary codec implementations;
+- internal tuning and test infrastructure;
+- credentials, keys and operational secrets;
+- exploit-relevant implementation details;
+- customer data and customer-specific integrations;
+- protected commercial releases.
 
 ---
 
 ## About Zetako
 
-**Zetako S.à r.l.** is a Luxembourg deep-tech company developing sovereign software infrastructure and proprietary data-compression technologies.
+**Zetako S.à r.l.** is a Luxembourg deep-tech company developing sovereign digital infrastructure and proprietary data technologies.
 
 **Website:** [zetako.ai](https://zetako.ai/)  
 **Contact:** contact@zetako.ai  
@@ -224,4 +211,4 @@ We intentionally keep private:
 
 ---
 
-<sub>Public benchmark and operational figures in the linked repositories represent specific test environments, datasets, product versions, profiles and measurement boundaries. They should always be interpreted together with their documented methodology and scope.</sub>
+<sub>Public benchmark and operational figures represent specific test environments, datasets, product versions and measurement boundaries. They are not universal guarantees for arbitrary workloads or deployments.</sub>
