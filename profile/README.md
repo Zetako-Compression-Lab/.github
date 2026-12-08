@@ -25,6 +25,7 @@ Production source code and proprietary codec cores remain private. These reposit
 | **ZCaps** | Adaptive lossless compression for modern data infrastructure | [Zcaps-Adaptive-lossless-statistical-compressor](https://github.com/Zetako-Compression-Lab/Zcaps-Adaptive-lossless-statistical-compressor) |
 | **ZChain** | Blockchain-native lossless compression engine | [ZChain-blockchain-native-lossless-compression-engine](https://github.com/Zetako-Compression-Lab/ZChain-blockchain-native-lossless-compression-engine) |
 | **ZNano** | Lossless compression for embedded telemetry | [Znano-Structured-Telemetry-Compression](https://github.com/Zetako-Compression-Lab/Znano-Structured-Telemetry-Compression) |
+| **ZPulse** | Research on ultra-low-bandwidth communication | [ZPulse-ultra-low-bandwidth-communication](https://github.com/Zetako-Compression-Lab/ZPulse-ultra-low-bandwidth-communication) |
 | **ZMDC** | Open modern-data compression corpus | [zetako-modern-data-corpus](https://github.com/Zetako-Compression-Lab/zetako-modern-data-corpus) |
 
 ---
@@ -55,7 +56,7 @@ The current public release line documents:
 | Remaining Admin `catalog_only` mappings | **0** |
 | Authority modes | **Deny / Ask / Allow** |
 | Emergency controls | **Pause / Resume / Cancel / Kill all** |
-| Last published automated test baseline | **1,613 tests** |
+| Published v2.80 baseline | **1,613 tests collected** |
 
 A ZNode Agent is a visible application principal operating through normal ZNode permissions and customer-defined policy. Effective authority remains governed by roles, scopes, ACLs, per-tool policy and human confirmation where required.
 
@@ -63,7 +64,7 @@ A ZNode Agent is a visible application principal operating through normal ZNode 
 
 The public ZNode repository is an engineering evidence layer rather than a mirror of the proprietary application source.
 
-[Explore ZNode →](https://github.com/Zetako-Compression-Lab/Znode-sovereign-workspace-infrastructure)
+[Explore ZNode v2.84 →](https://github.com/Zetako-Compression-Lab/Znode-sovereign-workspace-infrastructure) · [Try the v2.83 public demo →](https://demo.zetako.ai/splash)
 
 ---
 
@@ -128,18 +129,13 @@ The public repository documents product evolution, supported integration boundar
 
 ZNano targets device payloads where bandwidth, implementation footprint and exact reconstruction matter.
 
-Current public evidence includes:
+### December 2026 evidence
 
-| Metric | Current evidence |
-|---|---:|
-| SHA-verified structured rerun rows | **10 / 10 pass** |
-| SHA-verified incompressible controls | **4 / 4 pass** |
-| Verified structured reduction range | **23.46% – 90.85%** |
-| Verified structured mean reduction | **56.32%** |
-| Verified structured median reduction | **58.14%** |
-| MCU targets represented | **Cortex-M0/M0+, M3, M4, M4F** |
+- On 17 telemetry batches, ZNano v4 used **43.46% fewer compressed bytes** than NanoV3.1. On the Apple M4 test host, v4 decoded **7.70× faster** and took **2.00× as long to encode**. Both builds recovered all 344 frames exactly. [Comparison and methodology](https://github.com/Zetako-Compression-Lab/Znano-Structured-Telemetry-Compression/tree/main/docs/benchmarks/2026-12-01-nanov31-vs-znano-v4)
+- ZNano v4 reconstructed **107,869 batches** byte for byte across satellite telemetry, drone telemetry, smart meters and maritime AIS datasets. [Application benchmarks](https://github.com/Zetako-Compression-Lab/Znano-Structured-Telemetry-Compression/tree/main/docs/benchmarks/2026-12-01-znano-v4)
+- The v4 Mini encoder and decoder occupied **2,392 bytes of codec code** in the Cortex-M0 build tested in emulation. The C codecs matched the reference checks on **235,560 cases** on a RISC-V soft core running on a physical FPGA board. [Embedded validation](https://github.com/Zetako-Compression-Lab/Znano-Structured-Telemetry-Compression/tree/main/docs/benchmarks/2026-12-04-znano-v4-hardware)
 
-Public evidence covers metering, GNSS and telemetry workloads, multi-frame processing, selective frame decoding, host validation and MCU-oriented footprint measurements.
+The [15 August host benchmark](https://github.com/Zetako-Compression-Lab/Znano-Structured-Telemetry-Compression/blob/main/docs/BENCHMARKS_2026-08-15.md) remains available as the historical baseline for the **56.32% mean reduction** across ten SHA-256-verified structured rows.
 
 [Explore ZNano →](https://github.com/Zetako-Compression-Lab/Znano-Structured-Telemetry-Compression)
 
