@@ -95,7 +95,8 @@ A separate 41.1 GiB heterogeneous campaign covered **1,663 files across 25 corpo
 
 The modern-data corpus itself is published separately as **ZMDC**, with a frozen reference release, manifest and checksums.
 
-[Explore ZCaps →](https://github.com/Zetako-Compression-Lab/Zcaps-Adaptive-lossless-statistical-compressor)  
+[Explore ZCaps →](https://github.com/Zetako-Compression-Lab/Zcaps-Adaptive-lossless-statistical-compressor) · [November telecom and ZMDC benchmarks](https://github.com/Zetako-Compression-Lab/Zcaps-Adaptive-lossless-statistical-compressor/blob/main/docs/NOVEMBER-2026-BENCHMARKS.md)
+
 [Explore ZMDC →](https://github.com/Zetako-Compression-Lab/zetako-modern-data-corpus)
 
 ---
@@ -119,7 +120,7 @@ Selected current public results include:
 
 The public repository documents product evolution, supported integration boundaries and measured chain-specific results while keeping the proprietary compression core private.
 
-[Explore ZChain →](https://github.com/Zetako-Compression-Lab/ZChain-blockchain-native-lossless-compression-engine)
+[Explore ZChain →](https://github.com/Zetako-Compression-Lab/ZChain-blockchain-native-lossless-compression-engine) · [December Alloy/RLP research](https://github.com/Zetako-Compression-Lab/ZChain-blockchain-native-lossless-compression-engine/blob/main/docs/ZCHAIN_X_ALLOY_RLP_2026-12-04.md)
 
 ---
 
@@ -138,6 +139,14 @@ ZNano targets device payloads where bandwidth, implementation footprint and exac
 The [15 August host benchmark](https://github.com/Zetako-Compression-Lab/Znano-Structured-Telemetry-Compression/blob/main/docs/BENCHMARKS_2026-08-15.md) remains available as the historical baseline for the **56.32% mean reduction** across ten SHA-256-verified structured rows.
 
 [Explore ZNano →](https://github.com/Zetako-Compression-Lab/Znano-Structured-Telemetry-Compression)
+
+---
+
+# Zsat research
+
+Zsat explores lossless compression for space mission data. The first public research note documents a complete Landsat 8 band encoded and restored on a physical STM32H743, with a **59.16% reduction in bytes** and exact recovery for the tested band.
+
+[Read the Landsat hardware benchmark →](https://github.com/Zetako-Compression-Lab/.github/blob/main/research/ZSAT_LANDSAT_STM32H743_2026-12-04.md)
 
 ---
 
